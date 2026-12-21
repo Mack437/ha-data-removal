@@ -1,0 +1,58 @@
+name: Data Removal
+version: "1.0.0"
+slug: data-removal
+description: Free self-hosted data-broker removal - paced legal letters, form automation, deadline clocks, waiting-on-you queue
+url: https://github.com/Mack437/ha-data-removal
+arch: [amd64, aarch64]
+startup: application
+boot: auto
+ingress: true
+ingress_port: 8099
+panel_icon: mdi:shield-account
+panel_title: Data Removal
+homeassistant_api: true
+map: [data:rw]
+options:
+  full_name: ""
+  aliases: []
+  email: ""
+  address: ""
+  city: ""
+  state: MN
+  zip: ""
+  phone: ""
+  date_of_birth: ""
+  smtp_host: smtp.gmail.com
+  smtp_port: 587
+  smtp_user: ""
+  smtp_password: ""
+  smtp_from: ""
+  imap_host: imap.gmail.com
+  imap_user: ""
+  imap_password: ""
+  sends_per_day: 15
+  dry_run: true
+  form_automation: false
+  capsolver_api_key: ""
+schema:
+  full_name: str
+  aliases: [str]
+  email: str
+  address: str?
+  city: str
+  state: str
+  zip: str
+  phone: str?
+  date_of_birth: str?
+  smtp_host: str
+  smtp_port: port
+  smtp_user: str
+  smtp_password: password
+  smtp_from: str
+  imap_host: str
+  imap_user: str
+  imap_password: password
+  sends_per_day: int(1,100)
+  dry_run: bool
+  form_automation: bool
+  capsolver_api_key: password?

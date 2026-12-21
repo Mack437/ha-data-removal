@@ -1,0 +1,6 @@
+__pycache__/
+*.db
+options.json
+form_jobs.json
+form_results.json
+node_modules/

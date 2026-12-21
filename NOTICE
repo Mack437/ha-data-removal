@@ -1,0 +1,10 @@
+HA Data Removal
+Copyright (c) 2026 Mack437
+
+This product is a clean-room implementation inspired by:
+- f-ck_data_brokers (https://github.com/gary23w/f-ck_data_brokers), MIT License
+- remove-your-data (https://github.com/k7cfo/remove-your-data), Apache License 2.0
+- auto-identity-remove (https://github.com/stephenlthorn/auto-identity-remove), MIT License
+
+No upstream source code is included. This product is not named
+"remove-your-data" and does not use that project's marks.
